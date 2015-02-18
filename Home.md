@@ -1,0 +1,14 @@
+# Docker Container Checkpoint and Restore
+
+Docker has a rich set of commands to control the execution of a container.  Commands such as start, stop, restart, kill, pause, and unpause.  What is currently missing, however, is the ability to checkpoint and restore a container.
+
+Contaier Checkpoint and Restore (C/R) offers the following use cases:
+
+1. Ability to stop and start the Docker daemon (say for an upgrade) without having to stop the contianers and restart them from scratch, losing the work they had done when they were stopped.
+2. Ability to reboot the system without having to restart the containers from scratch.  Same benefits as use case 1 above.
+3. Ability to do "forensic debugging" of processes running in a container by examining their checkpoint images (open files, memory segments, etc.).
+4. Ability to migrate containers by restoring them on a different machine than where they were checkpointed.
+
+Here is a 2-minute [demo video](https://www.youtube.com/watch?v=HFt9v6yqsXo)of Docker checkpoint and restore in action.
+
+Instead of adding a huge amount of code to Docker to do checkpoint and restore, this project uses the [Checkpoint Restore In Userspace](http://criu.org) (CRIU) utility to bring native C/R functionality to Docker.  CRIU is a powerful open source tool that has been in wide usage for several years.
