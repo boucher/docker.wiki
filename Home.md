@@ -9,9 +9,9 @@ Container Checkpoint and Restore (C/R) offers the following use cases:
 3. Ability to do "forensic debugging" of processes running in a container by examining their checkpoint images (open files, memory segments, etc.).
 4. Ability to migrate containers by restoring them on a different machine than where they were checkpointed.
 
-Here is a 2-minute [demo video](https://www.youtube.com/watch?v=HFt9v6yqsXo) of Docker checkpoint and restore in action.
+Here is a 2-minute [demo video](https://www.youtube.com/watch?v=HFt9v6yqsXo) of Docker C/R in action.
 
-Instead of adding a huge amount of code to Docker to do checkpoint and restore, this project uses the [Checkpoint Restore In Userspace](http://criu.org) (CRIU) utility to bring native C/R functionality to Docker.  CRIU is a powerful open source tool that has been in wide usage for several years.
+Instead of adding a huge amount of code to Docker to do C/R, this project uses the [Checkpoint Restore In Userspace](http://criu.org) (CRIU) utility to bring native C/R functionality to Docker.  CRIU is a powerful open source tool that has been in wide usage for several years.
 
 ## Project History
 
