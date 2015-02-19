@@ -12,3 +12,18 @@ Container Checkpoint and Restore (C/R) offers the following use cases:
 Here is a 2-minute [demo video](https://www.youtube.com/watch?v=HFt9v6yqsXo) of Docker checkpoint and restore in action.
 
 Instead of adding a huge amount of code to Docker to do checkpoint and restore, this project uses the [Checkpoint Restore In Userspace](http://criu.org) (CRIU) utility to bring native C/R functionality to Docker.  CRIU is a powerful open source tool that has been in wide usage for several years.
+
+## Project History
+
+Project started out in April 2014.  The initial effort was identifying missing features in [CRIU](http://criu.org) to successfully checkpoint and restore a Docker container.  Patches to address the missing features were merged upstream.
+
+Starting with Docker 1.3, it was possible to C/R a Docker container externally.  Details are [provided here.](http://criu.org/Docker)
+
+External Docker C/R [was presented](https://speakerdeck.com/saied/experimental-docker-checkpoint-and-restore-with-criu) at Docker Meetup in September 2014.
+
+The first version of **native** Docker C/R [was presented](http://www.linuxplumbersconf.org/2014/ocw/proposals/1899) at Linux Plumbers Conference in October 2014.
+
+A more complete version of Docker C/R was demonstrated in a [short video](https://www.youtube.com/watch?v=HFt9v6yqsXo) in January 2015.
+
+
+
