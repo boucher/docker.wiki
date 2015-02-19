@@ -19,13 +19,13 @@ Project started out in April 2014.  The initial effort was identifying missing f
 
 Starting with Docker 1.3, it was possible to C/R a Docker container externally.  Details are [provided here.](http://criu.org/Docker)
 
-External Docker C/R [was presented](https://speakerdeck.com/saied/experimental-docker-checkpoint-and-restore-with-criu) at Docker Meetup in September 2014.
+As a proof of concept, external Docker C/R [was presented](https://speakerdeck.com/saied/experimental-docker-checkpoint-and-restore-with-criu) at Docker Meetup in September 2014.
 
 The first version of **native** Docker C/R [was presented](http://www.linuxplumbersconf.org/2014/ocw/proposals/1899) at Linux Plumbers Conference in October 2014.
 
 A more complete version of Docker C/R was demonstrated in a [short video](https://www.youtube.com/watch?v=HFt9v6yqsXo) in January 2015.
 
-## Current State
+## Status As Of February 2015
 
 The existing C/R code in Docker should be considered alpha, ready for detailed review and extensive testing to reach beta quality.  It works with the native exec driver (i.e., libcontainer) but it will not be difficult to make it work with LXC because LXC already supports CRIU.
 
