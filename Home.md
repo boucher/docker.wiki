@@ -31,6 +31,10 @@ The existing C/R code in Docker should be considered alpha, ready for detailed r
 
 Currently it's not possible to C/R an interactive Docker container (using /dev/console) but work is underway in CRIU to address this issue.
 
+## C/R Support in Libcontainer
+
+Docker's native execution driver, libcontainer, is a package with its own [repository](https://github.com/docker/libcontainer).  For easier C/R code review and build purposes, libcontainer in this repo includes C/R changes.
+
 
 
 
