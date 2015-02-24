@@ -13,7 +13,7 @@ Here is a 2-minute [demo video](https://www.youtube.com/watch?v=HFt9v6yqsXo) of 
 
 Instead of adding a huge amount of code to Docker to do C/R, this project uses the [Checkpoint Restore In Userspace](http://criu.org) (CRIU) utility to bring native C/R functionality to Docker.  CRIU is a powerful open source tool that has been in wide usage for several years.
 
-## Project History
+### Project History
 
 Project started out in April 2014.  The initial effort was identifying missing features in [CRIU](http://criu.org) to successfully checkpoint and restore a Docker container.  Patches to address the missing features were merged upstream.
 
@@ -25,17 +25,17 @@ The first version of **native** Docker C/R [was presented](http://www.linuxplumb
 
 A more complete version of Docker C/R was demonstrated in a [short video](https://www.youtube.com/watch?v=HFt9v6yqsXo) in January 2015.
 
-## Status As Of February 2015
+### Status As Of February 2015
 
 The existing C/R code in Docker should be considered alpha, ready for detailed review and extensive testing to reach beta quality.  It works with the native exec driver (i.e., libcontainer) but it will not be difficult to make it work with LXC because LXC already supports CRIU.
 
 Currently it's not possible to C/R an interactive Docker container (using /dev/console) but work is underway in CRIU to address this issue.
 
-## C/R Support in Libcontainer
+### C/R Support in Libcontainer
 
 Docker's native execution driver, libcontainer, is a package with its own [repository](https://github.com/docker/libcontainer).  For easier C/R code review and build purposes, libcontainer in this repo includes C/R changes.
 
-## Comments Marked with XXX
+### Comments Marked with XXX
 
 When reviewing the source code for C/R support, please pay special attention to comments marked with XXX as these are questions that need answers and/or discussion.  All XXX comments should be removed after the final code review.
 
