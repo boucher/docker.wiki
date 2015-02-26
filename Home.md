@@ -35,11 +35,10 @@ Currently it's not possible to C/R an interactive Docker container (using /dev/c
 
 Docker's native execution driver, libcontainer, is a package with its own [repository](https://github.com/docker/libcontainer).  For easier C/R code review and build purposes, libcontainer in this repo includes C/R changes.
 
+### Avoiding Regression Issues
+
+In order to avoid introducing regression issues, C/R support has been added without any real changes in the existing Docker code.  Therefore, parts of the C/R logic that are similar to the existing Docker logic can be combined together if they don't introduce any performance, stability, security, or other issues.
+
 ### Comments Marked with XXX
 
 When reviewing the source code for C/R support, please pay special attention to comments marked with XXX as these are questions that need answers and/or discussion.  All XXX comments should be removed after the final code review.
-
-
-
-
-
