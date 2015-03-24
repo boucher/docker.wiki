@@ -35,7 +35,7 @@ Currently it's not possible to C/R an interactive Docker container (using /dev/c
 
 ##### March 2015
 
-Work to integrate C/R changes into the new libcontainer which has changed significantly has started in the criu branch of libcontainer: https://github.com/docker/libcontainer/tree/criu.
+Work to integrate C/R changes into the new libcontainer which has changed significantly has started in the [criu branch](https://github.com/docker/libcontainer/tree/criu) of libcontainer.
 
 ### C/R Support in Libcontainer
 
