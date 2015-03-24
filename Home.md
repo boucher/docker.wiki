@@ -35,7 +35,7 @@ Currently it's not possible to C/R an interactive Docker container (using /dev/c
 
 ##### March 2015
 
-Work to integrate C/R changes into the new libcontainer which has changed significantly has started in the [criu branch](https://github.com/docker/libcontainer/tree/criu) of libcontainer.
+Work to integrate C/R changes into the new libcontainer which has changed significantly has started in the [criu branch](https://github.com/docker/libcontainer/tree/criu) of libcontainer.  Still work in progress, but here is a [5-minute video](https://asciinema.org/a/17622) of a Redis container checkpointed on one machine and restored on another.
 
 ### C/R Support in Libcontainer
 
