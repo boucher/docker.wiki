@@ -1,4 +1,4 @@
-release page:   https://github.com/boucher/docker/releases
+release page:   https://github.com/boucher/docker/releases  
 
 ###example:###
 
@@ -9,7 +9,7 @@ mv docker-1.9.0-dev /usr/bin/docker
 root@vm1:/usr/bin# ls docker
 docker  
  
-root@vm1:/usr/bin# docker -v
+root@vm1:/usr/bin# docker -v  
 Docker version 1.9.0-dev, build 59c375a, experimental
 
 
@@ -20,9 +20,9 @@ Linux vm1 3.13.11-ckt22
 3.13 must be patched, you 'd better use 3.19.
 
  
-compile CRIU by yourself.   https://criu.org/Installation
+compile CRIU by yourself.   https://criu.org/Installation  
 
-root@vm1:/usr/bin# criu -V
+root@vm1:/usr/bin# criu -V  
 
 Version: 2.2
 GitID: v2.2
@@ -30,8 +30,8 @@ GitID: v2.2
 
 ###then:###
 
-docker create -d --name test ubuntu
-docker checkpoint --image-dir=/tmp/test test
-docker restore --image-dir=/tmp/test test
+docker create -d --name test ubuntu  
+docker checkpoint --image-dir=/tmp/test test  
+docker restore --image-dir=/tmp/test test  
 
 
